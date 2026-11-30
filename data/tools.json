@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23",
+  "updated_at": "2026-11-30",
   "tools": [
     {
       "name": "Clash Verge Rev",
@@ -100,27 +100,27 @@
         "Linux",
         "Android"
       ],
-      "version": "v0.9.4",
-      "released": "2026-11-19",
-      "page": "https://github.com/chen08209/FlClash/releases/tag/v0.9.4",
+      "version": "v0.9.5",
+      "released": "2026-11-26",
+      "page": "https://github.com/concord-net/FlClash/releases/tag/v0.9.5",
       "desc": "ClashMeta 多平台客户端，跨平台界面一致。",
       "note": "Flutter 构建，体积略大。",
       "downloads": {
         "Windows": {
-          "label": "FlClash-0.9.4-windows-amd64-setup.exe",
-          "url": "https://github.com/chen08209/FlClash/releases/download/v0.9.4/FlClash-0.9.4-windows-amd64-setup.exe"
+          "label": "FlClash-0.9.5-windows-amd64-setup.exe",
+          "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-amd64-setup.exe"
         },
         "macOS": {
-          "label": "FlClash-0.9.4-macos-amd64.dmg",
-          "url": "https://github.com/chen08209/FlClash/releases/download/v0.9.4/FlClash-0.9.4-macos-amd64.dmg"
+          "label": "FlClash-0.9.5-macos-amd64.dmg",
+          "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-macos-amd64.dmg"
         },
         "Linux": {
-          "label": "FlClash-0.9.4-linux-amd64.AppImage",
-          "url": "https://github.com/chen08209/FlClash/releases/download/v0.9.4/FlClash-0.9.4-linux-amd64.AppImage"
+          "label": "FlClash-0.9.5-linux-amd64.AppImage",
+          "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-amd64.AppImage"
         },
         "Android": {
-          "label": "FlClash-0.9.4-android-amd64.apk",
-          "url": "https://github.com/chen08209/FlClash/releases/download/v0.9.4/FlClash-0.9.4-android-amd64.apk"
+          "label": "FlClash-0.9.5-android-amd64.apk",
+          "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-android-amd64.apk"
         }
       }
     },
@@ -231,27 +231,27 @@
         "Linux",
         "Android"
       ],
-      "version": "v1.14.4",
-      "released": "2026-10-24",
-      "page": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.4",
+      "version": "v1.14.6",
+      "released": "2026-11-28",
+      "page": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.6",
       "desc": "通用代理内核，跨平台协议齐全。",
       "note": "进阶用户/自建使用。",
       "downloads": {
         "Windows": {
-          "label": "sing-box-1.14.4-windows-amd64.zip",
-          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.4/sing-box-1.14.4-windows-amd64.zip"
+          "label": "sing-box-1.14.6-windows-amd64.zip",
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-windows-amd64.zip"
         },
         "macOS": {
-          "label": "sing-box-1.14.4-darwin-arm64.tar.gz",
-          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.4/sing-box-1.14.4-darwin-arm64.tar.gz"
+          "label": "sing-box-1.14.6-darwin-arm64.tar.gz",
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-darwin-arm64.tar.gz"
         },
         "Linux": {
-          "label": "sing-box_1.14.4_linux_amd64.deb",
-          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.4/sing-box_1.14.4_linux_amd64.deb"
+          "label": "sing-box_1.14.6_linux_amd64.deb",
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_amd64.deb"
         },
         "Android": {
-          "label": "SFA-1.14.4-arm64-v8a.apk",
-          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.4/SFA-1.14.4-arm64-v8a.apk"
+          "label": "SFA-1.14.6-arm64-v8a.apk",
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFA-1.14.6-arm64-v8a.apk"
         }
       }
     },

@@ -7,12 +7,12 @@
 | Clash Verge Rev | Windows/macOS/Linux | v2.5.10 | 2026-11-03 |
 | v2rayN | Windows/macOS/Linux | 7.25.6 | 2026-10-11 |
 | Karing | Windows/macOS/Android/iOS/Linux | v1.2.26.2934 | 2026-11-19 |
-| FlClash | Windows/macOS/Linux/Android | v0.9.4 | 2026-11-19 |
+| FlClash | Windows/macOS/Linux/Android | v0.9.5 | 2026-11-26 |
 | Hiddify | Windows/macOS/Android/iOS/Linux | v5.9.15 | 2026-11-19 |
 | NekoRay | Windows/macOS/Linux | 4.0.1 | 2024-12-12 |
 | Clash Meta for Android | Android | v2.11.37 | 2026-11-11 |
 | v2rayNG | Android | 2.3.15 | 2026-11-01 |
-| sing-box | Windows/macOS/Linux/Android | v1.14.4 | 2026-10-24 |
+| sing-box | Windows/macOS/Linux/Android | v1.14.6 | 2026-11-28 |
 | Mihomo | Windows/macOS/Linux/Android | v1.19.34 | 2026-11-11 |
 | Shadowrocket | iOS | 2.2.93 |  |
 | Surge 6 | iOS | 6.0.1 |  |
