@@ -2521,24 +2521,27 @@
     {
       "id": 68,
       "name": "prprCloud",
-      "advantage": "",
+      "advantage": "2+ 运营商接入、20+ 边缘网络；主打流媒体解锁；不限速、不限设备",
       "media": "广泛地区流媒体访问解锁",
-      "speed": "",
+      "speed": "未标上限（套餐写「速度不限」）",
       "mainland_access": true,
       "service_status": "normal",
       "plans": [
         {
           "name": "Aurora Access",
           "price": 15.0,
-          "traffic": "120–1000GB/月（流量档用户自选可调，最低档120GB）",
+          "traffic": "120GB/月起（可自选上调至 1000GB/月）",
           "duration": "月",
-          "cycle_raw": "按月计费，流量档每月可自行调整",
+          "cycle_raw": "月付（流量每月可调）",
           "device": "不限",
           "desc": "速度不限；2+运营商接入、20+边缘网络；流媒体解锁；不适用SLA保障；仅限账户本人使用；基础服务支持",
           "audit_note": "",
           "monthly": 15.0,
           "one_time": false,
-          "traffic_resets_monthly": true
+          "traffic_resets_monthly": true,
+          "gb_base": 120,
+          "max_gb": 1000,
+          "price_per_gb": 0.12
         }
       ],
       "plan_source": "repo",
@@ -2548,8 +2551,8 @@
       "has_unlimited": false,
       "short_url": "https://haiwanlink.com/68?site=11hao",
       "site_featured": false,
-      "updated_at": "2026-11-24 14:24",
-      "gate_note": "¥15/月为 120GB 档起价；流量档每月可自选上调，更高档位价格官网未标，需到站内查看；设备数不限；不适用 SLA 保障"
+      "updated_at": "2026-12-06 02:10",
+      "gate_note": "¥15/月为 120GB 档起价，每加 1GB 收 ¥0.12，最高 1000GB/月（约 ¥120.6/月）；季/半年/年付为月价 ×3/×6/×12，无折扣；不限速、不限设备、仅限账户本人使用；不适用 SLA 保障"
     }
   ],
   "synced_at": "2026-11-12 09:56:39"
