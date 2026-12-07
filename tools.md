@@ -12,13 +12,13 @@
 | NekoRay | Windows/macOS/Linux | 4.0.1 | 2024-12-12 |
 | Clash Meta for Android | Android | v2.11.37 | 2026-11-11 |
 | v2rayNG | Android | 2.3.15 | 2026-11-01 |
-| sing-box | Windows/macOS/Linux/Android | v1.14.6 | 2026-11-28 |
+| sing-box | Windows/macOS/Linux/Android | v1.14.8 | 2026-12-06 |
 | Mihomo | Windows/macOS/Linux/Android | v1.19.34 | 2026-11-11 |
 | Shadowrocket | iOS | 2.2.93 |  |
 | Surge 6 | iOS | 6.0.1 |  |
 | Loon | iOS | 3.5.3 |  |
 | Stash - Rule Based Proxy | iOS | 5.0.0 |  |
-| Quantumult X | iOS | 1.8.1 |  |
+| Quantumult X | iOS | 1.9.0 |  |
 
 ---
 

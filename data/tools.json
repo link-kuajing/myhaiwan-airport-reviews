@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-07",
   "tools": [
     {
       "name": "Clash Verge Rev",
@@ -231,27 +231,27 @@
         "Linux",
         "Android"
       ],
-      "version": "v1.14.6",
-      "released": "2026-11-28",
-      "page": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.6",
+      "version": "v1.14.8",
+      "released": "2026-12-06",
+      "page": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.8",
       "desc": "通用代理内核，跨平台协议齐全。",
       "note": "进阶用户/自建使用。",
       "downloads": {
         "Windows": {
-          "label": "sing-box-1.14.6-windows-amd64.zip",
-          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-windows-amd64.zip"
+          "label": "sing-box-1.14.8-windows-amd64.zip",
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.8/sing-box-1.14.8-windows-amd64.zip"
         },
         "macOS": {
-          "label": "sing-box-1.14.6-darwin-arm64.tar.gz",
-          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-darwin-arm64.tar.gz"
+          "label": "sing-box-1.14.8-darwin-arm64.tar.gz",
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.8/sing-box-1.14.8-darwin-arm64.tar.gz"
         },
         "Linux": {
-          "label": "sing-box_1.14.6_linux_amd64.deb",
-          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_amd64.deb"
+          "label": "sing-box_1.14.8_linux_amd64.deb",
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.8/sing-box_1.14.8_linux_amd64.deb"
         },
         "Android": {
-          "label": "SFA-1.14.6-arm64-v8a.apk",
-          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFA-1.14.6-arm64-v8a.apk"
+          "label": "SFA-1.14.8-arm64-v8a.apk",
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.8/SFA-1.14.8-arm64-v8a.apk"
         }
       }
     },
@@ -362,7 +362,7 @@
       "platforms": [
         "iOS"
       ],
-      "version": "1.8.1",
+      "version": "1.9.0",
       "released": "",
       "page": "https://apps.apple.com/us/app/quantumult-x/id1443988620",
       "desc": "iOS 规则分流客户端，配置项细致。",
