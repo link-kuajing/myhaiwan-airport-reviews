@@ -33,16 +33,16 @@
 - [paolu.md](paolu.md) — 失联/风险观察名单
 - [tools.md](tools.md) — 客户端工具清单
 - `data/` — 结构化数据（JSON）
-- `posts/` — 文章镜像全文（4 篇）
+- `posts/` — 文章镜像全文（5 篇）
 - `reviews/` — 文章镜像全文（23 篇）
 
 ## 最新文章
 
+- [机场跑路前兆有哪些？2026年8个信号按可信度排，附止损清单](https://myhaiwan.com/posts/2026-airport-paolu-signals/) — 2026-12-10
 - [2026年翻墙软件怎么装：客户端下载、订阅导入、连上外网三步走](https://myhaiwan.com/posts/2026-fanqiang-client-setup/) — 2026-12-07
 - [2026年prprCloud机场测评：只有一档套餐，流量自己调，买满1000G也只便宜3.5%](https://myhaiwan.com/reviews/prprCloud/) — 2026-12-06
 - [2026年SakuraCat机场测评：3.8元起付全站最低，每GB 0.38元也是十元以内最贵](https://myhaiwan.com/reviews/SakuraCat/) — 2026-12-05
 - [2026年夜煞云机场测评：折合月价 4.83 元排第二低，一年却只给 600G](https://myhaiwan.com/reviews/夜煞云/) — 2026-12-04
-- [2026年KuLi云机场测评：49.9元档名字写600G、说明写1200GB，包年只省2.6元](https://myhaiwan.com/reviews/KuLi云/) — 2026-11-30
 
 ---
 *数据每日 05:10 自动同步自主站公开接口快照，仅供参考；购买前请以服务商官网为准。*
