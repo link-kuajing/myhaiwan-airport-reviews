@@ -1,6 +1,6 @@
 {
   "site": "11hao",
-  "count": 25,
+  "count": 26,
   "featured": 3,
   "plans_from_repo": 14,
   "airports": [
@@ -2194,13 +2194,13 @@
       ],
       "plan_source": "repo",
       "plan_fetched_at": "2026-11-08T10:09:27.785Z",
-      "monthly_low": 47.41,
+      "monthly_low": 54.6,
       "monthly_high": 170.1,
       "has_unlimited": false,
       "short_url": "https://haiwanlink.com/58?site=11hao",
       "site_featured": false,
       "updated_at": "2026-11-18 18:58",
-      "gate_note": "起付门槛 ¥74.55（Smart Access Air 31天月付，200G/31天）；最低折合月价 ¥47.41（Group Access 月付）；500G/31天 档月付 ¥123.33、年付折合 ¥96.46；Premium Access X 12 ¥2041.2/年（折合 ¥170.1/月）与 Group Access ¥47.41/月 均为需先有基础套餐的附加服务，不能单独开通；¥2041.2 超支付宝单笔限额 ¥1500，需拆分支付",
+      "gate_note": "起付门槛 ¥74.55（Smart Access Air 31天月付，200G/31天）；最低折合月价 ¥54.6（Air 372天年付摊薄，¥655.2/年）；500G/31天 档月付 ¥123.33、年付折合 ¥96.46；Premium Access X 12 ¥2041.2/年（折合 ¥170.1/月）与 Group Access ¥47.41/月（5 台设备额度）均为需先有基础套餐的附加服务，不能单独开通、不计入起价；¥2041.2 超支付宝单笔限额 ¥1500，需拆分支付",
       "claim_source": "服务商公开页面",
       "claims_verified": false,
       "plan_source_label": "官网当前显示"
@@ -2553,6 +2553,74 @@
       "site_featured": false,
       "updated_at": "2026-12-06 02:10",
       "gate_note": "¥15/月为 120GB 档起价，每加 1GB 收 ¥0.12，最高 1000GB/月（约 ¥120.6/月）；季/半年/年付为月价 ×3/×6/×12，无折扣；不限速、不限设备、仅限账户本人使用；不适用 SLA 保障"
+    },
+    {
+      "id": 70,
+      "name": "云小狐",
+      "advantage": "40+ 节点覆盖香港、日本、新加坡、美国、英国等地区，每地区 A、B 双入口；全档峰值 1000Mbps、不限设备，配置不随价格变；VLESS + Reality（支持 UDP）；官方客户端 Windows / macOS / Android",
+      "media": "官网标 AI / 流媒体支持（未逐平台列名单）",
+      "speed": "峰值 1000Mbps（四档相同，官网标称值）",
+      "mainland_access": true,
+      "service_status": "normal",
+      "plans": [
+        {
+          "name": "畅享版 · 200GB",
+          "price": 108.0,
+          "traffic": "每月 200 GB",
+          "duration": "半年",
+          "device": "不限设备 · 主流平台客户端",
+          "desc": "AI / 流媒体支持  🌍 40+ 全球精选节点  ⚡ 晚高峰优化 · 智能线路调度  🚀 峰值最高 1000Mbps  📱 不限设备 · 主流平台客户端  🔐 TCP/UDP · VLESS + Reality  🔄 按订单日每月重置流量  🛡️ 平台故障除外,开通后不退款",
+          "audit_note": "",
+          "monthly": 18.0,
+          "one_time": false,
+          "traffic_resets_monthly": true
+        },
+        {
+          "name": "入门版 · 100GB",
+          "price": 99.0,
+          "traffic": "每月 100 GB 流量",
+          "duration": "年",
+          "device": "不限设备 · 主流平台客户端",
+          "desc": "AI / 流媒体支持  🌍 40+ 全球精选节点  ⚡ 晚高峰优化 · 智能线路调度  🚀 峰值最高 1000Mbps  📱 不限设备 · 主流平台客户端  🔐 TCP/UDP · VLESS + Reality  🔄 按订单日每月重置流量  🛡️ 平台故障除外,开通后不退款",
+          "audit_note": "",
+          "monthly": 8.25,
+          "one_time": false,
+          "traffic_resets_monthly": true
+        },
+        {
+          "name": "标准版 · 200GB",
+          "price": 168.0,
+          "traffic": "每月 200 GB 流量",
+          "duration": "年",
+          "device": "不限设备 · 主流平台客户端",
+          "desc": "AI / 流媒体支持  🌍 40+ 全球精选节点  ⚡ 晚高峰优化 · 智能线路调度  🚀 峰值最高 1000Mbps  📱 不限设备 · 主流平台客户端  🔐 TCP/UDP · VLESS + Reality  🔄 按订单日每月重置流量  🛡️ 平台故障除外,开通后不退款",
+          "audit_note": "",
+          "monthly": 14.0,
+          "one_time": false,
+          "traffic_resets_monthly": true
+        },
+        {
+          "name": "大流量版 · 500GB",
+          "price": 398.0,
+          "traffic": "每月 500 GB 流量",
+          "duration": "年",
+          "device": "不限设备 · 主流平台客户端",
+          "desc": "AI / 流媒体支持  🌍 40+ 全球精选节点  ⚡ 晚高峰优化 · 智能线路调度  🚀 峰值最高 1000Mbps  📱 不限设备 · 主流平台客户端  🔐 TCP/UDP · VLESS + Reality  🔄 按订单日每月重置流量  🛡️ 平台故障除外,开通后不退款",
+          "audit_note": "",
+          "monthly": 33.17,
+          "one_time": false,
+          "traffic_resets_monthly": true
+        }
+      ],
+      "plan_source": "shortlink",
+      "plan_fetched_at": "2026-12-12T02:05:00+08:00",
+      "monthly_low": 8.25,
+      "monthly_high": 33.17,
+      "has_unlimited": false,
+      "short_url": "https://haiwanlink.com/70?site=11hao",
+      "site_featured": false,
+      "updated_at": "2026-12-12 02:05",
+      "gate_note": "4 档全为半年付/年付，没有月付与季付：最低实付 ¥99（入门版 100GB/月，年付一次性付清，折合 ¥8.25/月）；畅享版 ¥108/半年（200GB/月，折合 ¥18/月）；标准版 ¥168/年（200GB/月，折合 ¥14/月）；大流量版 ¥398/年（500GB/月，折合 ¥33.17/月）。四档节点、峰值速率、设备数相同，加价只加流量；流量按下单日每月重置，当月不够可另购流量包叠加；开通后不支持无理由退款，平台故障导致无法使用可申请全额退款"
     }
   ],
   "synced_at": "2026-11-12 09:56:39"
