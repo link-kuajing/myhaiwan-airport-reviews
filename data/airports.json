@@ -1,6 +1,6 @@
 {
   "site": "11hao",
-  "count": 26,
+  "count": 27,
   "featured": 3,
   "plans_from_repo": 14,
   "airports": [
@@ -2621,6 +2621,117 @@
       "site_featured": false,
       "updated_at": "2026-12-12 02:05",
       "gate_note": "4 档全为半年付/年付，没有月付与季付：最低实付 ¥99（入门版 100GB/月，年付一次性付清，折合 ¥8.25/月）；畅享版 ¥108/半年（200GB/月，折合 ¥18/月）；标准版 ¥168/年（200GB/月，折合 ¥14/月）；大流量版 ¥398/年（500GB/月，折合 ¥33.17/月）。四档节点、峰值速率、设备数相同，加价只加流量；流量按下单日每月重置，当月不够可另购流量包叠加；开通后不支持无理由退款，平台故障导致无法使用可申请全额退款"
+    },
+    {
+      "id": 69,
+      "name": "U1S1",
+      "advantage": "BGP 三网优化 + IEPL 专线；全档不限设备数、标称不限速；四档月付 24.5～148.5 元，另有一档 96 元/年的 60GB 月付档（折合 8 元/月）；标称流媒体与 AI 解锁",
+      "media": "标称流媒体 / AI 解锁（未逐平台列名单）",
+      "speed": "标称不限速（未标注具体 Mbps）",
+      "mainland_access": true,
+      "service_status": "normal",
+      "plans": [
+        {
+          "name": "u1s1 · 就是好用包",
+          "price": 96.0,
+          "traffic": "60GB/月",
+          "duration": "年",
+          "cycle_raw": "年付",
+          "device": "不限",
+          "desc": "BGP三网优化+IEPL专线，不限速，ss协议，流媒体/AI解锁，每两月+200兆带宽",
+          "audit_note": "",
+          "monthly": 8.0,
+          "one_time": false,
+          "traffic_resets_monthly": true
+        },
+        {
+          "name": "u1s1 · 不限时包",
+          "price": 168.0,
+          "traffic": "288GB（一次性，不过期）",
+          "duration": "一次性",
+          "cycle_raw": "一次性",
+          "device": "不限",
+          "desc": "288G不过期备用包，vless协议，BGP+IEPL专线，流媒体/AI解锁",
+          "audit_note": "",
+          "monthly": null,
+          "one_time": true,
+          "traffic_resets_monthly": false
+        },
+        {
+          "name": "u1s1 · 普通人真够了包",
+          "price": 24.5,
+          "traffic": "150GB/月",
+          "duration": "月",
+          "cycle_raw": "月付",
+          "device": "不限",
+          "desc": "BGP三网优化+IEPL专线，不限速，vless协议，流媒体/AI解锁",
+          "audit_note": "",
+          "monthly": 24.5,
+          "one_time": false,
+          "traffic_resets_monthly": true
+        },
+        {
+          "name": "u1s1 · 你以为用不到包",
+          "price": 36.5,
+          "traffic": "300GB/月",
+          "duration": "月",
+          "cycle_raw": "月付",
+          "device": "不限设备数量",
+          "desc": "BGP三网优化+IEPL专线；不限速不限设备；流媒体/AI解锁；每两月+200M带宽",
+          "audit_note": "",
+          "monthly": 36.5,
+          "one_time": false,
+          "traffic_resets_monthly": true
+        },
+        {
+          "name": "u1s1 · 瘾大就拉满包",
+          "price": 73.5,
+          "traffic": "700GB/月",
+          "duration": "月",
+          "cycle_raw": "月付",
+          "device": "不限设备数量",
+          "desc": "BGP三网优化+IEPL专线；不限速不限设备；流媒体/AI解锁；每两月+200M带宽",
+          "audit_note": "",
+          "monthly": 73.5,
+          "one_time": false,
+          "traffic_resets_monthly": true
+        },
+        {
+          "name": "u1s1 · 我全都要包",
+          "price": 148.5,
+          "traffic": "1.5TB/月",
+          "duration": "月",
+          "cycle_raw": "月付",
+          "device": "不限设备数量",
+          "desc": "BGP三网优化+IEPL专线；不限速不限设备；流媒体/AI解锁；每两月+200M带宽",
+          "audit_note": "",
+          "monthly": 148.5,
+          "one_time": false,
+          "traffic_resets_monthly": true
+        },
+        {
+          "name": "u1s1 · 定制包",
+          "price": 600.0,
+          "traffic": "0GB（按需定制，无标准流量）",
+          "duration": "月",
+          "cycle_raw": "月付",
+          "device": "未标注",
+          "desc": "定制方案：跨境电商/TikTok/海外直播场景，详情咨询在线客服",
+          "audit_note": "按需定制档：页面流量显示 0GB、由客服报价，不计入折合月价区间；设备数页面未标注",
+          "monthly": null,
+          "one_time": false,
+          "traffic_resets_monthly": true
+        }
+      ],
+      "plan_source": "repo",
+      "plan_fetched_at": "2026-12-10T03:20:11.490Z",
+      "monthly_low": 8.0,
+      "monthly_high": 148.5,
+      "has_unlimited": true,
+      "short_url": "https://haiwanlink.com/69?site=11hao",
+      "site_featured": false,
+      "updated_at": "2026-12-10 03:20",
+      "gate_note": "7 档：四档月付 24.5/36.5/73.5/148.5 元对 150/300/700/1536GB；一档年付 96 元 60GB/月（折合 8 元/月，需一次付清 12 个月）；一档一次性 168 元 288GB 不过期；一档定制 600 元起、按需报价、无标准流量。最低实付 ¥24.5（150GB 月付档），8 元/月 是年付摊薄价。六档全部不限设备数量。"
     }
   ],
   "synced_at": "2026-11-12 09:56:39"
