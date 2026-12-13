@@ -33,16 +33,16 @@
 - [paolu.md](paolu.md) — 失联/风险观察名单
 - [tools.md](tools.md) — 客户端工具清单
 - `data/` — 结构化数据（JSON）
-- `posts/` — 文章镜像全文（5 篇）
+- `posts/` — 文章镜像全文（6 篇）
 - `reviews/` — 文章镜像全文（26 篇）
 
 ## 最新文章
 
+- [2026年机场折合月价怎么算：年付看着便宜，每GB可能更贵](https://myhaiwan.com/posts/2026-airport-monthly-price-math/) — 2026-12-14
 - [2026年U1S1机场测评：折合月价 8 元那档，每 GB 比 36.5 元档贵一成](https://myhaiwan.com/reviews/U1S1/) — 2026-12-13
 - [2026年云小狐机场测评：没有月付，200GB 半年付比年付贵两成](https://myhaiwan.com/reviews/云小狐/) — 2026-12-12
 - [2026年瑶瑶领先机场测评：9.9元384G，只有凌晨才按0.1倍率扣](https://myhaiwan.com/reviews/瑶瑶领先/) — 2026-12-11
 - [机场跑路前兆有哪些？2026年8个信号按可信度排，附止损清单](https://myhaiwan.com/posts/2026-airport-paolu-signals/) — 2026-12-10
-- [2026年翻墙软件怎么装：客户端下载、订阅导入、连上外网三步走](https://myhaiwan.com/posts/2026-fanqiang-client-setup/) — 2026-12-07
 
 ---
 *数据每日 05:10 自动同步自主站公开接口快照，仅供参考；购买前请以服务商官网为准。*
