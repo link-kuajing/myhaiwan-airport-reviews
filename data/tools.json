@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-14",
   "tools": [
     {
       "name": "Clash Verge Rev",
@@ -67,27 +67,27 @@
         "iOS",
         "Linux"
       ],
-      "version": "v1.2.26.2934",
-      "released": "2026-11-19",
-      "page": "https://github.com/KaringX/karing/releases/tag/v1.2.26.2934",
+      "version": "v1.2.28.3100",
+      "released": "2026-12-13",
+      "page": "https://github.com/KaringX/karing/releases/tag/v1.2.28.3100",
       "desc": "全平台通用客户端（含 iOS），界面现代、分流规则可编辑。",
       "note": "iOS 版走 App Store。",
       "downloads": {
         "Windows": {
-          "label": "karing_1.2.26.2934_windows_x64.exe",
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2934/karing_1.2.26.2934_windows_x64.exe"
+          "label": "karing_1.2.28.3100_windows_x64.exe",
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_windows_x64.exe"
         },
         "macOS": {
-          "label": "karing_1.2.26.2934_macos_universal.dmg",
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2934/karing_1.2.26.2934_macos_universal.dmg"
+          "label": "karing_1.2.28.3100_macos_universal.dmg",
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_macos_universal.dmg"
         },
         "Android": {
-          "label": "karing_1.2.26.2934_android_arm.apk",
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2934/karing_1.2.26.2934_android_arm.apk"
+          "label": "karing_1.2.28.3100_android_arm.apk",
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_android_arm.apk"
         },
         "Linux": {
-          "label": "karing_1.2.26.2934_linux_amd64.deb",
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2934/karing_1.2.26.2934_linux_amd64.deb"
+          "label": "karing_1.2.28.3100_linux_amd64.deb",
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_linux_amd64.deb"
         }
       }
     },
@@ -192,15 +192,15 @@
       "platforms": [
         "Android"
       ],
-      "version": "v2.11.37",
-      "released": "2026-11-11",
-      "page": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.37",
+      "version": "v2.11.38",
+      "released": "2026-12-12",
+      "page": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.38",
       "desc": "ClashMeta 的 Android 客户端，纯净无广告。",
       "note": "需在系统设置允许 VPN 权限。",
       "downloads": {
         "Android": {
-          "label": "cmfa-2.11.37-meta-arm64-v8a-release.apk",
-          "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.37/cmfa-2.11.37-meta-arm64-v8a-release.apk"
+          "label": "cmfa-2.11.38-meta-arm64-v8a-release.apk",
+          "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-arm64-v8a-release.apk"
         }
       }
     },
@@ -231,27 +231,27 @@
         "Linux",
         "Android"
       ],
-      "version": "v1.14.8",
-      "released": "2026-12-06",
-      "page": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.8",
+      "version": "v1.14.9",
+      "released": "2026-12-11",
+      "page": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.9",
       "desc": "通用代理内核，跨平台协议齐全。",
       "note": "进阶用户/自建使用。",
       "downloads": {
         "Windows": {
-          "label": "sing-box-1.14.8-windows-amd64.zip",
-          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.8/sing-box-1.14.8-windows-amd64.zip"
+          "label": "sing-box-1.14.9-windows-amd64.zip",
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-windows-amd64.zip"
         },
         "macOS": {
-          "label": "sing-box-1.14.8-darwin-arm64.tar.gz",
-          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.8/sing-box-1.14.8-darwin-arm64.tar.gz"
+          "label": "sing-box-1.14.9-darwin-arm64.tar.gz",
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-darwin-arm64.tar.gz"
         },
         "Linux": {
-          "label": "sing-box_1.14.8_linux_amd64.deb",
-          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.8/sing-box_1.14.8_linux_amd64.deb"
+          "label": "sing-box_1.14.9_linux_amd64.deb",
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_amd64.deb"
         },
         "Android": {
-          "label": "SFA-1.14.8-arm64-v8a.apk",
-          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.8/SFA-1.14.8-arm64-v8a.apk"
+          "label": "SFA-1.14.9-arm64-v8a.apk",
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFA-1.14.9-arm64-v8a.apk"
         }
       }
     },
@@ -264,23 +264,23 @@
         "Linux",
         "Android"
       ],
-      "version": "v1.19.34",
-      "released": "2026-11-11",
-      "page": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.34",
+      "version": "v1.19.35",
+      "released": "2026-12-12",
+      "page": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.35",
       "desc": "Clash Meta 内核，多数客户端的运行核心。",
       "note": "想手动部署内核可选。",
       "downloads": {
         "Windows": {
-          "label": "mihomo-windows-amd64-compatible-v1.19.34.zip",
-          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-windows-amd64-compatible-v1.19.34.zip"
+          "label": "mihomo-windows-amd64-compatible-v1.19.35.zip",
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-windows-amd64-compatible-v1.19.35.zip"
         },
         "Linux": {
-          "label": "mihomo-linux-amd64-compatible-v1.19.34.gz",
-          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-linux-amd64-compatible-v1.19.34.gz"
+          "label": "mihomo-linux-amd64-compatible-v1.19.35.gz",
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-linux-amd64-compatible-v1.19.35.gz"
         },
         "Android": {
-          "label": "mihomo-android-arm64-v8-v1.19.34.gz",
-          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.34/mihomo-android-arm64-v8-v1.19.34.gz"
+          "label": "mihomo-android-arm64-v8-v1.19.35.gz",
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-android-arm64-v8-v1.19.35.gz"
         }
       }
     },
@@ -326,7 +326,7 @@
       "platforms": [
         "iOS"
       ],
-      "version": "3.5.3",
+      "version": "3.5.4",
       "released": "",
       "page": "https://apps.apple.com/us/app/loon/id1373567447",
       "desc": "iOS 规则分流客户端，配置项细致。",
@@ -344,7 +344,7 @@
       "platforms": [
         "iOS"
       ],
-      "version": "5.0.0",
+      "version": "5.1.0",
       "released": "",
       "page": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349",
       "desc": "iOS 规则分流客户端，规则集丰富。",
@@ -362,7 +362,7 @@
       "platforms": [
         "iOS"
       ],
-      "version": "1.9.0",
+      "version": "1.9.1",
       "released": "",
       "page": "https://apps.apple.com/us/app/quantumult-x/id1443988620",
       "desc": "iOS 规则分流客户端，配置项细致。",
