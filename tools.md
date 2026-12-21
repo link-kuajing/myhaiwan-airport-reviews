@@ -15,10 +15,7 @@
 | sing-box | Windows/macOS/Linux/Android | v1.14.9 | 2026-12-11 |
 | Mihomo | Windows/macOS/Linux/Android | v1.19.35 | 2026-12-12 |
 | Shadowrocket | iOS | 2.2.93 |  |
-| Surge 6 | iOS | 6.0.1 |  |
-| Loon | iOS | 3.5.4 |  |
-| Stash - Rule Based Proxy | iOS | 5.1.0 |  |
-| Quantumult X | iOS | 1.9.1 |  |
+| Surge 6 | iOS | 6.1.0 |  |
 
 ---
 

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-21",
   "tools": [
     {
       "name": "Clash Verge Rev",
@@ -308,7 +308,7 @@
       "platforms": [
         "iOS"
       ],
-      "version": "6.0.1",
+      "version": "6.1.0",
       "released": "",
       "page": "https://apps.apple.com/us/app/surge-6/id1442620678",
       "desc": "iOS 规则引擎强项，脚本与模块生态最完整。",
@@ -317,60 +317,6 @@
         "iOS": {
           "label": "App Store",
           "url": "https://apps.apple.com/us/app/surge-6/id1442620678"
-        }
-      }
-    },
-    {
-      "name": "Loon",
-      "repo": null,
-      "platforms": [
-        "iOS"
-      ],
-      "version": "3.5.4",
-      "released": "",
-      "page": "https://apps.apple.com/us/app/loon/id1373567447",
-      "desc": "iOS 规则分流客户端，配置项细致。",
-      "note": "$7.99 · Loon Lab Limited",
-      "downloads": {
-        "iOS": {
-          "label": "App Store",
-          "url": "https://apps.apple.com/us/app/loon/id1373567447"
-        }
-      }
-    },
-    {
-      "name": "Stash - Rule Based Proxy",
-      "repo": null,
-      "platforms": [
-        "iOS"
-      ],
-      "version": "5.1.0",
-      "released": "",
-      "page": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349",
-      "desc": "iOS 规则分流客户端，规则集丰富。",
-      "note": "$5.99 · Stash Networks Limited",
-      "downloads": {
-        "iOS": {
-          "label": "App Store",
-          "url": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349"
-        }
-      }
-    },
-    {
-      "name": "Quantumult X",
-      "repo": null,
-      "platforms": [
-        "iOS"
-      ],
-      "version": "1.9.1",
-      "released": "",
-      "page": "https://apps.apple.com/us/app/quantumult-x/id1443988620",
-      "desc": "iOS 规则分流客户端，配置项细致。",
-      "note": "$9.99 · Cross Utility Ltd",
-      "downloads": {
-        "iOS": {
-          "label": "App Store",
-          "url": "https://apps.apple.com/us/app/quantumult-x/id1443988620"
         }
       }
     }
