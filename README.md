@@ -33,16 +33,16 @@
 - [paolu.md](paolu.md) — 失联/风险观察名单
 - [tools.md](tools.md) — 客户端工具清单
 - `data/` — 结构化数据（JSON）
-- `posts/` — 文章镜像全文（13 篇）
+- `posts/` — 文章镜像全文（14 篇）
 - `reviews/` — 文章镜像全文（26 篇）
 
 ## 最新文章
 
+- [2026年机场设备数怎么限：27家里7家不限设备，最紧的一档只给1台](https://myhaiwan.com/posts/2026-airport-device-limit/) — 2026-12-23
 - [2026年机场流媒体解锁怎么选：27家都写全解锁，只有4家把平台名字列全](https://myhaiwan.com/posts/2026-airport-streaming-unlock/) — 2026-12-22
 - [2026年免费机场和付费机场的真实差距：付费一年 45.6 元起，买的是三样东西](https://myhaiwan.com/posts/2026-free-vs-paid-airport/) — 2026-12-21
 - [2026年机场同主体识别：一家跑路全家避险的六步查法](https://myhaiwan.com/posts/2026-airport-same-operator-check/) — 2026-12-20
 - [2026年机场为什么建议月付：把最坏损失锁死在一个月](https://myhaiwan.com/posts/2026-airport-why-monthly-payment/) — 2026-12-19
-- [2026年机场IEPL专线是什么：专线、中转、BGP、家宽六个名词一次讲清](https://myhaiwan.com/posts/2026-airport-iepl-zhuanxian/) — 2026-12-18
 
 ---
 *数据每日 05:10 自动同步自主站公开接口快照，仅供参考；购买前请以服务商官网为准。*
