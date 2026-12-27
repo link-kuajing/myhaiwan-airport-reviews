@@ -123,7 +123,7 @@ excerpt: "免费节点和付费机场差的不是那点月费。站内 27 家价
 
 上面讲的都是付费买到的。这一节说付费**买不到的**：它不保你不被跑路。
 
-<a href="/posts/2026-airport-paolu/">跑路黑榜</a>上现在挂着 15 家：6 家已确认跑路（二猫云、极速大师、银河云、万达云、隐云、奈云），9 家高危（Tspeedcat、宇宙云、微风网络、魔法喵、星岛梦、Seele Cloud、极速云、VikingLinks、SKYLUMO）。其中有几笔钱是真实付出去的：
+<a href="/posts/2026-airport-paolu/">跑路黑榜</a>上现在挂着 15 家：7 家已确认跑路（二猫云、极速大师、银河云、万达云、隐云、奈云、星岛梦），8 家高危（Tspeedcat、宇宙云、微风网络、魔法喵、Seele Cloud、极速云、VikingLinks、SKYLUMO）。其中有几笔钱是真实付出去的：
 
 - <a href="/paolu/ermaoyun/">二猫云</a>：96 元的年付档，买完当天节点全红；
 - <a href="/paolu/xingdaomeng/">星岛梦</a>：96 元的高校套餐三天零可用，100 元永久包第二天只剩 330Kbps；
