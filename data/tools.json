@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-28",
   "tools": [
     {
       "name": "Clash Verge Rev",
@@ -9,23 +9,23 @@
         "macOS",
         "Linux"
       ],
-      "version": "v2.5.10",
-      "released": "2026-11-03",
-      "page": "https://github.com/clash-verge-rev/clash-verge-rev/releases/tag/v2.5.10",
+      "version": "v2.6.0",
+      "released": "2026-12-15",
+      "page": "https://github.com/clash-verge-rev/clash-verge-rev/releases/tag/v2.6.0",
       "desc": "基于 Mihomo 内核的 Tauri 桌面客户端，界面清爽、订阅与规则组可视化，新手首选。",
       "note": "Windows 需 WebView2；提供 x64/arm64 安装包与 dmg/deb。",
       "downloads": {
         "Windows": {
-          "label": "Clash.Verge_2.5.10_x64-setup.exe",
-          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64-setup.exe"
+          "label": "Clash.Verge_2.6.0_x64-setup.exe",
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_x64-setup.exe"
         },
         "macOS": {
-          "label": "Clash.Verge_2.5.10_x64.dmg",
-          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64.dmg"
+          "label": "Clash.Verge_2.6.0_x64.dmg",
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_x64.dmg"
         },
         "Linux": {
-          "label": "Clash.Verge_2.5.10_amd64.deb",
-          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_amd64.deb"
+          "label": "Clash.Verge_2.6.0_amd64.deb",
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_amd64.deb"
         }
       }
     },
@@ -67,27 +67,27 @@
         "iOS",
         "Linux"
       ],
-      "version": "v1.2.28.3100",
-      "released": "2026-12-13",
-      "page": "https://github.com/KaringX/karing/releases/tag/v1.2.28.3100",
+      "version": "v1.2.29.3212",
+      "released": "2026-12-24",
+      "page": "https://github.com/KaringX/karing/releases/tag/v1.2.29.3212",
       "desc": "全平台通用客户端（含 iOS），界面现代、分流规则可编辑。",
       "note": "iOS 版走 App Store。",
       "downloads": {
         "Windows": {
-          "label": "karing_1.2.28.3100_windows_x64.exe",
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_windows_x64.exe"
+          "label": "karing_1.2.29.3212_windows_x64.exe",
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3212/karing_1.2.29.3212_windows_x64.exe"
         },
         "macOS": {
-          "label": "karing_1.2.28.3100_macos_universal.dmg",
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_macos_universal.dmg"
+          "label": "karing_1.2.29.3212_macos_universal.dmg",
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3212/karing_1.2.29.3212_macos_universal.dmg"
         },
         "Android": {
-          "label": "karing_1.2.28.3100_android_arm.apk",
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_android_arm.apk"
+          "label": "karing_1.2.29.3212_android_arm.apk",
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3212/karing_1.2.29.3212_android_arm.apk"
         },
         "Linux": {
-          "label": "karing_1.2.28.3100_linux_amd64.deb",
-          "url": "https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_linux_amd64.deb"
+          "label": "karing_1.2.29.3212_linux_amd64.deb",
+          "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3212/karing_1.2.29.3212_linux_amd64.deb"
         }
       }
     },
@@ -100,27 +100,27 @@
         "Linux",
         "Android"
       ],
-      "version": "v0.9.5",
-      "released": "2026-11-26",
-      "page": "https://github.com/concord-net/FlClash/releases/tag/v0.9.5",
+      "version": "v0.9.7",
+      "released": "2026-12-20",
+      "page": "https://github.com/concord-net/FlClash/releases/tag/v0.9.7",
       "desc": "ClashMeta 多平台客户端，跨平台界面一致。",
       "note": "Flutter 构建，体积略大。",
       "downloads": {
         "Windows": {
-          "label": "FlClash-0.9.5-windows-amd64-setup.exe",
-          "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-amd64-setup.exe"
+          "label": "FlClash-0.9.7-windows-amd64-setup.exe",
+          "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-windows-amd64-setup.exe"
         },
         "macOS": {
-          "label": "FlClash-0.9.5-macos-amd64.dmg",
-          "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-macos-amd64.dmg"
+          "label": "FlClash-0.9.7-macos-amd64.dmg",
+          "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-macos-amd64.dmg"
         },
         "Linux": {
-          "label": "FlClash-0.9.5-linux-amd64.AppImage",
-          "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-amd64.AppImage"
+          "label": "FlClash-0.9.7-linux-amd64.AppImage",
+          "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-linux-amd64.AppImage"
         },
         "Android": {
-          "label": "FlClash-0.9.5-android-amd64.apk",
-          "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-android-amd64.apk"
+          "label": "FlClash-0.9.7-android-amd64.apk",
+          "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-android-amd64.apk"
         }
       }
     },
@@ -192,15 +192,15 @@
       "platforms": [
         "Android"
       ],
-      "version": "v2.11.38",
-      "released": "2026-12-12",
-      "page": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.38",
+      "version": "v2.11.39",
+      "released": "2026-12-24",
+      "page": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.39",
       "desc": "ClashMeta 的 Android 客户端，纯净无广告。",
       "note": "需在系统设置允许 VPN 权限。",
       "downloads": {
         "Android": {
-          "label": "cmfa-2.11.38-meta-arm64-v8a-release.apk",
-          "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-arm64-v8a-release.apk"
+          "label": "cmfa-2.11.39-meta-arm64-v8a-release.apk",
+          "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.39/cmfa-2.11.39-meta-arm64-v8a-release.apk"
         }
       }
     },
@@ -231,27 +231,27 @@
         "Linux",
         "Android"
       ],
-      "version": "v1.14.9",
-      "released": "2026-12-11",
-      "page": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.9",
+      "version": "v1.14.11",
+      "released": "2026-12-23",
+      "page": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.11",
       "desc": "通用代理内核，跨平台协议齐全。",
       "note": "进阶用户/自建使用。",
       "downloads": {
         "Windows": {
-          "label": "sing-box-1.14.9-windows-amd64.zip",
-          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-windows-amd64.zip"
+          "label": "sing-box-1.14.11-windows-amd64.zip",
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.11/sing-box-1.14.11-windows-amd64.zip"
         },
         "macOS": {
-          "label": "sing-box-1.14.9-darwin-arm64.tar.gz",
-          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-darwin-arm64.tar.gz"
+          "label": "sing-box-1.14.11-darwin-arm64.tar.gz",
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.11/sing-box-1.14.11-darwin-arm64.tar.gz"
         },
         "Linux": {
-          "label": "sing-box_1.14.9_linux_amd64.deb",
-          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_amd64.deb"
+          "label": "sing-box_1.14.11_linux_amd64.deb",
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.11/sing-box_1.14.11_linux_amd64.deb"
         },
         "Android": {
-          "label": "SFA-1.14.9-arm64-v8a.apk",
-          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFA-1.14.9-arm64-v8a.apk"
+          "label": "SFA-1.14.11-arm64-v8a.apk",
+          "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.11/SFA-1.14.11-arm64-v8a.apk"
         }
       }
     },
@@ -264,23 +264,23 @@
         "Linux",
         "Android"
       ],
-      "version": "v1.19.35",
-      "released": "2026-12-12",
-      "page": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.35",
+      "version": "v1.19.36",
+      "released": "2026-12-24",
+      "page": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.36",
       "desc": "Clash Meta 内核，多数客户端的运行核心。",
       "note": "想手动部署内核可选。",
       "downloads": {
         "Windows": {
-          "label": "mihomo-windows-amd64-compatible-v1.19.35.zip",
-          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-windows-amd64-compatible-v1.19.35.zip"
+          "label": "mihomo-windows-amd64-compatible-v1.19.36.zip",
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/mihomo-windows-amd64-compatible-v1.19.36.zip"
         },
         "Linux": {
-          "label": "mihomo-linux-amd64-compatible-v1.19.35.gz",
-          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-linux-amd64-compatible-v1.19.35.gz"
+          "label": "mihomo-linux-amd64-compatible-v1.19.36.gz",
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/mihomo-linux-amd64-compatible-v1.19.36.gz"
         },
         "Android": {
-          "label": "mihomo-android-arm64-v8-v1.19.35.gz",
-          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-android-arm64-v8-v1.19.35.gz"
+          "label": "mihomo-android-arm64-v8-v1.19.36.gz",
+          "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/mihomo-android-arm64-v8-v1.19.36.gz"
         }
       }
     },
@@ -290,7 +290,7 @@
       "platforms": [
         "iOS"
       ],
-      "version": "2.2.93",
+      "version": "2.2.94",
       "released": "",
       "page": "https://apps.apple.com/us/app/shadowrocket/id932747118",
       "desc": "iOS 端最主流的订阅客户端，支持规则分流与脚本。",
@@ -308,7 +308,7 @@
       "platforms": [
         "iOS"
       ],
-      "version": "6.1.0",
+      "version": "6.1.1",
       "released": "",
       "page": "https://apps.apple.com/us/app/surge-6/id1442620678",
       "desc": "iOS 规则引擎强项，脚本与模块生态最完整。",
@@ -317,6 +317,60 @@
         "iOS": {
           "label": "App Store",
           "url": "https://apps.apple.com/us/app/surge-6/id1442620678"
+        }
+      }
+    },
+    {
+      "name": "Loon",
+      "repo": null,
+      "platforms": [
+        "iOS"
+      ],
+      "version": "3.5.5",
+      "released": "",
+      "page": "https://apps.apple.com/us/app/loon/id1373567447",
+      "desc": "iOS 规则分流客户端，配置项细致。",
+      "note": "$7.99 · Loon Lab Limited",
+      "downloads": {
+        "iOS": {
+          "label": "App Store",
+          "url": "https://apps.apple.com/us/app/loon/id1373567447"
+        }
+      }
+    },
+    {
+      "name": "Stash - Rule Based Proxy",
+      "repo": null,
+      "platforms": [
+        "iOS"
+      ],
+      "version": "5.1.1",
+      "released": "",
+      "page": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349",
+      "desc": "iOS 规则分流客户端，规则集丰富。",
+      "note": "$5.99 · Stash Networks Limited",
+      "downloads": {
+        "iOS": {
+          "label": "App Store",
+          "url": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349"
+        }
+      }
+    },
+    {
+      "name": "Quantumult X",
+      "repo": null,
+      "platforms": [
+        "iOS"
+      ],
+      "version": "1.9.1",
+      "released": "",
+      "page": "https://apps.apple.com/us/app/quantumult-x/id1443988620",
+      "desc": "iOS 规则分流客户端，配置项细致。",
+      "note": "$9.99 · Cross Utility Ltd",
+      "downloads": {
+        "iOS": {
+          "label": "App Store",
+          "url": "https://apps.apple.com/us/app/quantumult-x/id1443988620"
         }
       }
     }
