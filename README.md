@@ -33,16 +33,16 @@
 - [paolu.md](paolu.md) — 失联/风险观察名单
 - [tools.md](tools.md) — 客户端工具清单
 - `data/` — 结构化数据（JSON）
-- `posts/` — 文章镜像全文（18 篇）
+- `posts/` — 文章镜像全文（19 篇）
 - `reviews/` — 文章镜像全文（27 篇）
 
 ## 最新文章
 
+- [2026年机场计费周期怎么看：28家只有1家按31天算，一样的月付一年差出12天](https://myhaiwan.com/posts/2026-airport-billing-cycle/) — 2027-01-01
 - [2026年网际快车机场测评：同一个198元，一边是1000GB永久包，一边是21900GB一年](https://myhaiwan.com/reviews/网际快车/) — 2026-12-31
 - [2026年机场节点地区怎么看：27家只有11家写了数字，有家首页40+节点套餐页只写30+](https://myhaiwan.com/posts/2026-airport-node-coverage/) — 2026-12-27
 - [2026年机场套餐名字怎么看：27家九种起名路数，叫「畅享」的比「标准」贵近三成](https://myhaiwan.com/posts/2026-airport-plan-naming/) — 2026-12-26
 - [2026年机场带宽怎么看：27家标称最高2000Mbps，有的套餐小字只给300Mbps](https://myhaiwan.com/posts/2026-airport-speed-limit/) — 2026-12-25
-- [2026年机场流量用超了怎么办：27家里8家写明重置包，最贵的一档0.85元/GB](https://myhaiwan.com/posts/2026-airport-traffic-reset-pack/) — 2026-12-24
 
 ---
 *数据每日 05:10 自动同步自主站公开接口快照，仅供参考；购买前请以服务商官网为准。*
